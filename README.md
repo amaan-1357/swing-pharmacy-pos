@@ -17,7 +17,7 @@ A desktop point-of-sale system for a pharmacy, built with Java Swing and MySQL. 
 Requires JDK 17 or later and a local MySQL server. The libraries are in `JARs/`.
 
 1. Run `resources/Pharmacy_POS_Script.sql` in MySQL. It creates the database, stored procedures, sample data and two sample logins.
-2. Set your own MySQL username and password in the `getConnection()` methods in `src/Model/DAOs/IDAO.java` and `src/Model/StoredProcedures/LoginAuthenticate.java`.
+2. Set the `MYSQL_PASSWORD` environment variable to your MySQL password, for example `export MYSQL_PASSWORD='your-password'`. The app connects as `root`; to use another account, change it in `src/Model/DAOs/IDAO.java` and `src/Model/StoredProcedures/LoginAuthenticate.java`.
 3. Change `pdfPath` in `src/Controller/ActionListionerController/Admin/Sales/BillChargeButtonListener.java` to a folder on your computer. It is a fixed path, and PDF bills won't save without this.
 4. Compile and start the app from the repository root:
 

@@ -67,6 +67,6 @@ public class LoginAuthenticate {
      * @throws SQLException If a database access error occurs.
      */
     private static Connection getConnection() throws SQLException {
-        return DriverManager.getConnection("jdbc:mysql://localhost/pharmacy_pos", "root", "DragonBall1!");
+        return DriverManager.getConnection("jdbc:mysql://localhost/pharmacy_pos", "root", System.getenv("MYSQL_PASSWORD"));
     }
 }

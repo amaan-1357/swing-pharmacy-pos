@@ -17,6 +17,6 @@ public interface IDAO {
      */
     static Connection getConnection() throws SQLException {
         // Establish a connection to the MySQL database using JDBC
-        return DriverManager.getConnection("jdbc:mysql://localhost/pharmacy_pos", "root", "DragonBall1!");
+        return DriverManager.getConnection("jdbc:mysql://localhost/pharmacy_pos", "root", System.getenv("MYSQL_PASSWORD"));
     }
 }
